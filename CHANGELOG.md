@@ -1,3 +1,7 @@
+## 3.0.2
+
+- [Android] Use compileSdkVersion 36.
+
 ## 3.0.1
 
 - [Android] Added namespace to build.gradle.
