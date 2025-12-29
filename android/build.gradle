@@ -22,7 +22,7 @@ rootProject.allprojects {
 apply plugin: 'com.android.library'
 
 android {
-    compileSdkVersion 30
+    compileSdkVersion 36
     namespace 'com.vodemn.light_sensor'
 
     defaultConfig {
